@@ -1,4 +1,5 @@
 > 🆕 **Novo desafio:** [Ransomware, Keylogger e Estratégias de Defesa (Python defensivo)](./desafio-malwares-defesa-python/README.md) — estudo conceitual das ameaças, reflexão sobre defesa e ferramentas defensivas em Python (monitor de integridade SHA-256 e analisador de logs), com testes automatizados.
+> 🛡️ **Novo desafio (DIO Agent):** [DIO Agent — Mentor de Cibersegurança](./dio-agent-ciberseguranca/README.md) — especialização do DIO Agent com skill vulnerability-analysis, base security-basics.md, ajustes em persona.md e AGENTS.md, e laboratório de SQL Injection antes/depois com testes automatizados.
 
 # Desafio DIO — Simulando um Ataque de Brute Force de Senhas com Medusa e Kali Linux
 
