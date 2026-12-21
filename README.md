@@ -1,3 +1,5 @@
+> 🆕 **Novo desafio:** [Ransomware, Keylogger e Estratégias de Defesa (Python defensivo)](./desafio-malwares-defesa-python/README.md) — estudo conceitual das ameaças, reflexão sobre defesa e ferramentas defensivas em Python (monitor de integridade SHA-256 e analisador de logs), com testes automatizados.
+
 # Desafio DIO — Simulando um Ataque de Brute Force de Senhas com Medusa e Kali Linux
 
 ## Objetivo
